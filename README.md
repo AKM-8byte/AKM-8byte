@@ -1,3 +1,5 @@
+**Türkçe** | [English](README.en.md)
+
 # AKM-8byte (akm8byte)
 
 Merhaba, ben **AKM** — GitHub'da **AKM-8byte**. Oyun, araç ve web projeleri yapıyorum.
