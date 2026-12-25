@@ -1,4 +1,4 @@
-[Türkçe](README.md) · **English**
+[Türkçe](README.tr.md) · **English**
 
 # Ahmet Kayra · AKM-8byte
 
