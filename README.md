@@ -1,21 +1,58 @@
-**Türkçe** | [English](README.en.md)
+**Türkçe** · [English](README.en.md)
 
-# AKM-8byte (akm8byte)
+# Ahmet Kayra · AKM-8byte
 
-Merhaba, ben **AKM** — GitHub'da **AKM-8byte**. Oyun, araç ve web projeleri yapıyorum.
-Hi, I'm **AKM** (**AKM-8byte** / akm8byte) — I build games, tools and web projects.
+Oyunlar, bilimsel görselleştirmeler, yazılım araçları ve kısa filmler üretiyorum. Yapay zekâyı geliştirme sürecinde kullanıyor; fikir, tasarım, test ve yayın aşamalarında deneyler yapıyorum.
 
-🌐 **Site / Website:** [akm-8byte.github.io/akmwebsite](https://akm-8byte.github.io/akmwebsite/) — izlediğim filmler, oynadığım oyunlar ve projelerim
+[**Kişisel web sitem**](https://akm-8byte.github.io/akmwebsite/) · [**itch.io**](https://akm-8byte.itch.io/)
 
-## Projeler / Projects
+## Öne çıkan çalışmalar
 
-| Proje | Açıklama |
-|---|---|
-| [VEdit](https://github.com/AKM-8byte/vedit) | Claude ile üretilen videolar için düzenleme ve animasyon aracı (Python, FFmpeg, MCP) |
-| [FreeKick](https://github.com/AKM-8byte/FreeKick) | Godot 4 ile yapılmış, fizik tabanlı 3B serbest vuruş oyunu — [itch.io'da oyna](https://akm-8byte.itch.io/freekick-game) |
-| [Cumhuriyet'e Giden Yol](https://akm-8byte.github.io/akmwebsite/projeler/cumhuriyet/) | Samsun'dan Cumhuriyet'e uzanan yolu harita ve animasyonlarla anlatan iki dilli site |
-| [AKM Web Sitesi](https://github.com/AKM-8byte/akmwebsite) | Film, oyun ve projelerimi topladığım kişisel arşiv |
+### Bilim ve eğitim
 
-## Teknolojiler / Tech
+**[UYAN](https://github.com/AKM-8byte/uyan)**  
+Sıradan bir günün ardındaki fiziği, biyolojiyi ve kimyayı anlatan 17 dakikalık etkileşimli 3B film. Three.js ile hazırlandı.  
+[Filmi izle](https://www.youtube.com/watch?v=uGYzxH494DY) · [Etkileşimli sürüm (bilgisayar)](https://akm-8byte.github.io/uyan/)
 
-`Python` · `JavaScript` · `HTML/CSS` · `Godot / GDScript` · `Django`
+**[Okul Araçları](https://github.com/AKM-8byte/okul-araclari)**  
+Öğretmenler ve öğrenciler için yoklama, oturma düzeni, not çizelgesi ve planlama araçları. Veriler cihazda kalır; hesap açmak gerekmez.  
+[Tarayıcıda kullan](https://akm-8byte.github.io/okul-araclari/)
+
+### Oyunlar
+
+**[Gece Yolu](https://github.com/AKM-8byte/gece-yolu-oyun)**  
+Karlı bir kış gecesinde geçen, piksel sanatı estetiğine sahip birinci şahıs sürüş oyunu.  
+[Ücretsiz oyna](https://akm-8byte.itch.io/gece-yolu)
+
+**[FreeKick](https://github.com/AKM-8byte/FreeKick)**  
+Godot ile geliştirilmiş 3B serbest vuruş simülasyonu. Top fiziği, falso, prosedürel animasyon ve farklı kamera açıları.  
+[Oyunu dene](https://akm-8byte.itch.io/freekick-game)
+
+### Yazılım ve yaratıcı araçlar
+
+**[VEdit](https://github.com/AKM-8byte/vedit)**  
+Kodla üretilen videoları düzenlemek, animasyonlandırmak ve render almak için Python, FFmpeg ve MCP tabanlı masaüstü aracı.
+
+**[YanEkran](https://github.com/AKM-8byte/yan-ekran)**  
+Telefonu, bilgisayarın performansını takip edebileceğin ve müziği yönetebileceğin yerel ağ üzerinden çalışan ikinci bir ekrana dönüştüren araç.  
+[Windows sürümü](https://github.com/AKM-8byte/yan-ekran/releases/latest)
+
+**[AKM-DOS](https://github.com/AKM-8byte/AKM-DOS)**  
+Python ile geliştirilen deneysel komut sistemi ve mini masaüstü ortamı.
+
+**[Zamanın Radyosu](https://github.com/AKM-8byte/zamanin-radyosu)**  
+Saat ve tarihe göre tarayıcıda müzik üreten bir ses ve görsel deney.  
+[Dinle](https://akm-8byte.github.io/zamanin-radyosu/)
+
+### Kısa filmler ve diğer çalışmalar
+
+- [İYİYİM](https://youtu.be/LlJ8Wbn9gus) · Depresyon üzerine 3B kısa film.
+- [KÖMÜR](https://youtu.be/qyvkCEdRwv8) · Bir babanın giderek silikleşmesini anlatan sözsüz kısa film.
+- [Cumhuriyet'e Giden Yol](https://akm-8byte.github.io/akmwebsite/projeler/cumhuriyet/) · Harita ve animasyonlarla hazırlanan iki dilli tarih projesi.
+- [Kişisel arşiv](https://github.com/AKM-8byte/akmwebsite) · Film, oyun ve projelerimi bir araya getiren web sitesi.
+
+## Kullandığım teknolojiler
+
+`Python` · `JavaScript` · `HTML/CSS` · `Three.js` · `Godot / GDScript` · `C# / .NET` · `FFmpeg` · `MCP`
+
+Projelerle ilgili geri bildirim ve önerilere açığım. Herkese açık depolara issue bırakabilirsiniz.
